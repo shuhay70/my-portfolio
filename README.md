@@ -12,8 +12,8 @@
 - **TypeScript** - 型安全な開発
 - **Tailwind CSS** - ユーティリティファーストのCSSフレームワーク
 - **next-intl** - 多言語対応（i18n）
-- **Framer Motion** - アニメーション
-- **Three.js** - 3Dグラフィックス
+- **React Bits** - アニメーション
+
 
 ## 特徴
 
